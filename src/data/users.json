@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "key": "Food",
+      "label": "Food",
+      "description": "Protein-rich staples for everyday cooking and storage."
+    },
+    {
+      "key": "grains",
+      "label": "Grains",
+      "description": "Fresh grain options for households, shops, and bulk orders."
+    },
+    {
+      "key": "fruits",
+      "label": "Fruits",
+      "description": "Seasonal fruit picks with bright storefront-ready visuals."
+    },
+    {
+      "key": "oils",
+      "label": "Oils",
+      "description": "Cooking oils selected for quality, consistency, and supply."
+    },
+    {
+      "key": "spice-powders",
+      "label": "Spice Powders",
+      "description": "Ground spice essentials for flavor, color, and aroma."
+    }
+  ],
+  "defaultUsers": [
+    {
+      "name": "Demo Farmer",
+      "gender": "male",
+      "mobile": "9876543210",
+      "email": "farmer@agromart.com",
+      "password": "farmer123",
+      "fullAddress": "AgroMart Farmhouse, Greenfield Road, Pune, Maharashtra",
+      "role": "user"
+    }
+  ],
+  "adminCredentials": {
+    "email": "admin@agromart.com",
+    "password": "admin123",
+    "role": "admin",
+    "name": "AgroMart Admin",
+    "gender": "prefer-not-to-say",
+    "mobile": "0000000000",
+    "fullAddress": "AgroMart HQ, Main Market Road, Mumbai, Maharashtra"
+  }
+}
