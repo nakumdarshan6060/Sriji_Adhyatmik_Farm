@@ -5,9 +5,14 @@ import { AppRoutes } from './pages/index';
 import './styles/variables.css';
 import './styles/global.css';
 
+const basename =
+  process.env.NODE_ENV === 'production' && process.env.PUBLIC_URL && process.env.PUBLIC_URL !== '.'
+    ? process.env.PUBLIC_URL
+    : '/';
+
 function App() {
   return (
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter basename={basename} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <AuthProvider>
         <CartProvider>
           <AppRoutes />
